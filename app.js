@@ -233,6 +233,10 @@ function imageDir() {
   return currentTab === "animals" ? "images/" : "images/plants/";
 }
 
+function thumbDir() {
+  return imageDir() + "thumbs/";
+}
+
 function render(filter) {
   const list = activeList();
   const q = (filter || "").trim().toLowerCase();
@@ -246,7 +250,7 @@ function render(filter) {
     card.setAttribute("aria-label", title(name));
 
     const img = document.createElement("img");
-    img.src = imageDir() + name + ".webp";
+    img.src = thumbDir() + name + ".webp";
     img.alt = title(name);
     img.loading = "lazy";
 

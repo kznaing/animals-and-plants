@@ -12,6 +12,9 @@ child-friendly description.
   `lion.webp`, copied from `/home/kzn/animals`
 - `images/plants/` — 100 plant illustrations (`.webp`), copied from
   `/home/kzn/plants`
+- `images/thumbs/` and `images/plants/thumbs/` — small 320px thumbnails
+  used for the grid, so scrolling loads ~3 MB instead of ~67 MB; the
+  detail modal still shows the full-size image
 
 No build step, no backend. Serve the folder with any static file server,
 e.g. `python3 -m http.server 8000` and open http://localhost:8000/.
