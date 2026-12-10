@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animal &amp; Plant Friends</title>
+<link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+  <header>
+    <h1>🐾🌿 Animal &amp; Plant Friends</h1>
+    <p class="subtitle">Tap an animal or plant to see it big!</p>
+    <div class="tabs" role="tablist" aria-label="Choose animals or plants">
+      <button id="tab-animals" class="tab active" type="button" role="tab" aria-selected="true">🐾 Animals</button>
+      <button id="tab-plants" class="tab" type="button" role="tab" aria-selected="false">🌱 Plants</button>
+    </div>
+    <input id="search" type="search" placeholder="Search animals and plants…" autocomplete="off" aria-label="Search animals and plants">
+    <p id="count"></p>
+  </header>
+
+  <main>
+    <div id="grid" class="grid"></div>
+    <p id="empty" class="empty" hidden>Nothing found. Try another name!</p>
+  </main>
+
+  <div id="modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-name">
+    <div class="modal-card">
+      <button id="close" class="close" aria-label="Back to all animals and plants">← Back</button>
+      <img id="modal-img" src="" alt="">
+      <h2 id="modal-name"></h2>
+      <p id="modal-desc"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>100 animal friends and 100 plant friends — tap, search and explore!</p>
+  </footer>
+
+  <script src="app.js?v=2"></script>
+</body>
+</html>
